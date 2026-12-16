@@ -214,6 +214,13 @@ html[data-theme="night"] .i-moon{display:none}
   .hero-text{display:flex; flex-direction:column; justify-content:center; min-height:100%}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none !important; animation:none !important} .link:hover{transform:none}}
+.cvbox{margin-top:clamp(26px,4vw,40px);padding:22px 20px;border-radius:20px;text-align:center;display:grid;justify-items:center;gap:8px;background-image:linear-gradient(135deg,var(--chip),var(--glow) 60%,var(--chip));border:1px solid var(--chip-border)}
+.cvbox svg{width:30px;height:30px;stroke:var(--accent);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.cvbox h2{font-size:1.15rem;margin:0;color:var(--text)}
+.cvbox p{margin:0 0 6px;font-size:.92rem;color:var(--muted)}
+.cvbtn{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:300px;padding:14px 22px;border-radius:14px;font-weight:700;font-size:1rem;color:#fff;text-decoration:none;background-image:linear-gradient(120deg,var(--rule),var(--accent));box-shadow:0 12px 22px -14px var(--rule);transition:transform .18s ease}
+.cvbtn:hover{transform:translateY(-2px)}
+.cvbtn svg{width:18px;height:18px;stroke:#fff}
 </style>
 </head>
 <body>
@@ -394,6 +401,14 @@ html[data-theme="night"] .i-moon{display:none}
   </section>
 
 
+
+  <section class="cvbox" id="cv-download">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3h7l4.5 4.5V21h-11.5z"/><path d="M13.5 3v4.5H18"/><path d="M9.5 13h5"/><path d="M9.5 16.5h3.5"/></svg>
+    <h2><span class="en">Short CV</span><span class="ar">السيرة الذاتية المختصرة</span></h2>
+    <p><span class="en">English version, one page (PDF)</span><span class="ar">نسخة عربية، صفحة واحدة (PDF)</span></p>
+    <a class="cvbtn en" href="/assets/cv-short-en.pdf" download="Mohamed-Adel-Abdo-CV-EN.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="M7.5 11l4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>Download CV</a>
+    <a class="cvbtn ar" href="/assets/cv-short-ar.pdf" download="Mohamed-Adel-Abdo-CV-AR.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="M7.5 11l4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>تحميل السيرة الذاتية</a>
+  </section>
 
   <section class="sec">
     <div class="sec-head"><span class="mark" aria-hidden="true"></span><h2><span class="en">Contact</span><span class="ar">تواصل</span></h2></div>
